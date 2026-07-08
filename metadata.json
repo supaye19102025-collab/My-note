@@ -1,0 +1,6 @@
+{
+  "name": "My Secret Notes",
+  "description": "A private, fully offline, encrypted notes application featuring beautiful glassmorphism design, local AES-256 security, and native backup & restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
